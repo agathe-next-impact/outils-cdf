@@ -1,11 +1,11 @@
 /* =============================================================================
  * Identité visuelle « Peer to Peer » (édité par Next Impact) — Tailwind v4
- * Charte « Lagune » (teal) :
+ * Charte « Lagune » (palette chaude dorée) :
  *   - Grille modulaire (bento) à GOUTTIÈRE : cartes arrondies espacées.
- *   - ARRONDIS doux (cartes ~24px, boutons pilule) + OMBRES douces teintées teal.
+ *   - ARRONDIS doux (cartes ~24px, boutons pilule) + OMBRES douces teintées.
  *   - Fond QUASI-BLANC + bandes neutres très claires ; encre PLUM.
- *   - Accent TEAL : --accent est ASSOMBRI pour l'AA (texte/fills) ; --accent-bright
- *     (#1E9AA0, teal de marque) reste DÉCORATIF (blobs), jamais sous du texte.
+ *   - Accent DORÉ : --accent est ASSOMBRI en ambre pour l'AA (texte/fills) ; --accent-bright
+ *     (#FABF52, doré de marque) reste DÉCORATIF (blobs), jamais sous du texte.
  *   - Exception domaine santé mentale : rouge (danger crise) conservé ; warning neutre.
  *   - Clair par défaut + sombre (next-themes, classe .dark). prefers-reduced-motion respecté.
  *   - Typo : Inter Tight (titres + corps) + DM Mono (eyebrows / méta / chiffres).
@@ -28,7 +28,7 @@
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);       /* fond doux (lavande) de chip d'icône */
   --color-accent-strong: var(--accent-strong);   /* appui/pressé */
-  --color-accent-bright: var(--accent-bright);   /* teal de marque (#1E9AA0) — DÉCORATIF only */
+  --color-accent-bright: var(--accent-bright);   /* doré de marque (#FABF52) — DÉCORATIF only */
   --color-accent-ink: var(--on-accent);
   --color-on-accent: var(--on-accent);           /* texte sur aplat coloré (cream en clair, foncé en sombre) */
 
@@ -76,36 +76,36 @@
   --border:      #E3E7E3;  /* filet hairline (faint)                         */
   --line-strong: #cfd6d4;  /* filet au survol                               */
 
-  --accent:        #0E747A;  /* teal assombri — AA sur cream/blanc (texte + fills) */
-  --accent-strong: #0A5C61;  /* appui / pressé / hover */
-  --accent-soft:   #D7ECEC;  /* fond doux (lavande) */
-  --accent-bright: #1E9AA0;  /* teal de marque — DÉCORATIF (blobs), jamais sous texte */
-  --accent-rgb:    30, 154, 160;  /* teal de marque, pour les ombres/glows teintées */
-  --on-accent:     #FCFCFB;  /* quasi-blanc sur aplat teal */
+  --accent:        #9A6A12;  /* ambre doré assombri — AA sur cream/blanc (texte + fills) */
+  --accent-strong: #7E560C;  /* appui / pressé / hover */
+  --accent-soft:   #FBE9C2;  /* fond doux (doré pâle) */
+  --accent-bright: #FABF52;  /* doré de marque — DÉCORATIF (blobs), jamais sous texte */
+  --accent-rgb:    250, 191, 82;  /* doré de marque, pour les ombres/glows teintées */
+  --on-accent:     #FCFCFB;  /* quasi-blanc sur aplat ambre */
 
-  /* Accent SECONDAIRE « framboise » — duo d'énergie (chiffres clés, highlight,
-     1 surface teintée). Teal reste primaire (nav, CTA, identité). Dosé. */
-  --accent-2:        #A8466A;  /* framboise — AA sur blanc/cream (texte + chiffres) */
-  --accent-2-bright: #E87CA1;  /* framboise vive — décoratif */
-  --accent-2-soft:   #F6D8E2;  /* voile framboise — surface teintée douce / highlight */
+  /* Accent SECONDAIRE « corail » — duo d'énergie (chiffres clés, highlight,
+     1 surface teintée). Le doré reste primaire (nav, CTA, identité). Dosé. */
+  --accent-2:        #C04A22;  /* corail assombri — AA sur blanc/cream (texte + chiffres) */
+  --accent-2-bright: #FA8952;  /* corail vif — décoratif */
+  --accent-2-soft:   #FCDFCB;  /* voile corail — surface teintée douce / highlight */
 
   --hero-bg:   #16292C;  --hero-ink: #FCFCFB;  --hero-line: #2A3F43;  /* bloc plum */
 
-  /* Pastels (bandes / tuiles) + framboise décoratif */
-  --tile-lavender: #D7ECEC;  /* aqua froid */
-  --tile-peach:    #F6D8E2;  /* rosé framboise — accent / décoratif (plus en fond de bande) */
-  --tile-sage:     #DAE8EC;  /* bleu poudré */
-  --tile-rose:     #E87CA1;  /* framboise vive — décoratif (blobs) */
-  --tile-cream:    #F4E7CF;  /* box--soft → brioche (crème dorée chaude) */
-  --tile-blue:     #DAE8EC;  /* box--second → sauge */
+  /* Pastels (bandes / tuiles) + corail/salmon décoratifs */
+  --tile-lavender: #FCE3C6;  /* pêche-crème pâle */
+  --tile-peach:    #FAD3AD;  /* pêche — accent / décoratif (plus en fond de bande) */
+  --tile-sage:     #FBEAC0;  /* jaune pâle */
+  --tile-rose:     #FAA596;  /* salmon vif — décoratif (blobs) */
+  --tile-cream:    #FBE7C2;  /* box--soft → brioche (crème dorée chaude) */
+  --tile-blue:     #FBEAC0;  /* box--second → jaune pâle */
   --ink-pastel:    #16292C;  /* texte plum posé sur une tuile pastel */
   --band-bg:       #F2F2F0;  /* fond de bande / panneau : gris très clair (séparation douce) */
 
   /* Catégories : 1 accent + 1 pastel assorti par catégorie (accents AA sur blanc).
-     Triade joaillière : teal / myrtille / framboise (3 catégories distinctes). */
-  --cat-q: #0E747A;  --cat-q-soft: #D7ECEC;  /* questionnaires — teal / lavande */
-  --cat-p: #5A4FA0;  --cat-p-soft: #E7E3F6;  /* parcours — myrtille / violet pâle (AA sur blanc) */
-  --cat-c: #A8466A;  --cat-c-soft: #F6D8E2;  /* carnets — framboise / rosé (AA sur blanc) */
+     Triade chaude : doré / salmon / corail (3 catégories distinctes). */
+  --cat-q: #9A6A12;  --cat-q-soft: #FBE9C2;  /* questionnaires — doré / doré pâle */
+  --cat-p: #BC4E54;  --cat-p-soft: #FCE0DA;  /* parcours — salmon assombri / salmon pâle (AA sur blanc) */
+  --cat-c: #C04A22;  --cat-c-soft: #FCDFCB;  /* carnets — corail / corail pâle (AA sur blanc) */
 
   /* Sécurité (exception crise) + warning NEUTRE (ni jaune ni teal) */
   --warning:    #5E7176;  --warning-soft: #ECEAE4;  /* gris-teal neutre */
@@ -132,35 +132,35 @@
   --border:      #2A3F43;  /* filet très discret */
   --line-strong: #3A5358;
 
-  --accent:        #5FC4C9;  /* teal clair — AA sur sombre (texte + fills) */
-  --accent-strong: #82D4D8;
-  --accent-soft:   #143034;  /* chip sombre teinté */
-  --accent-bright: #5FC4C9;  /* décoratif (blobs) — déjà clair en sombre */
-  --accent-rgb:    95, 196, 201;  /* glow teinté (teal clair) */
-  --on-accent:     #07191B;  /* texte foncé sur aplat teal clair */
+  --accent:        #FABF52;  /* doré clair — AA sur sombre (texte + fills) */
+  --accent-strong: #FCD27E;
+  --accent-soft:   #3A2E12;  /* chip sombre teinté doré */
+  --accent-bright: #FABF52;  /* décoratif (blobs) — déjà clair en sombre */
+  --accent-rgb:    250, 191, 82;  /* glow teinté (doré clair) */
+  --on-accent:     #241A06;  /* texte foncé sur aplat doré clair */
 
-  --accent-2:        #E59BB6;  /* framboise clair — AA sur sombre */
-  --accent-2-bright: #E87CA1;
-  --accent-2-soft:   #3A2531;  /* voile framboise sombre */
+  --accent-2:        #FA8952;  /* corail clair — AA sur sombre */
+  --accent-2-bright: #FA8952;
+  --accent-2-soft:   #3A2014;  /* voile corail sombre */
 
   --hero-bg:   #0A1517;  --hero-ink: #F1F4F3;  --hero-line: #2A3F43;
 
   /* Pastels assombris (usage parcimonieux, lisibles en sombre) */
-  --tile-lavender: #15302F;
-  --tile-peach:    #3A2531;  /* rosé framboise sombre */
-  --tile-sage:     #1B3437;
-  --tile-rose:     #5A2E42;  /* framboise sombre */
-  --tile-cream:    #2A2318;  /* brioche sombre */
-  --tile-blue:     #1B3437;
+  --tile-lavender: #2E2614;
+  --tile-peach:    #3A2A18;  /* pêche sombre */
+  --tile-sage:     #2E2A16;
+  --tile-rose:     #FAA596;  /* salmon — décoratif (déjà clair en sombre) */
+  --tile-cream:    #2A2316;  /* brioche sombre */
+  --tile-blue:     #2E2A16;
   --band-bg:       #152529;  /* fond de bande sombre neutre */
 
   --warning:    #9DB0B3;  --warning-soft: #1E3539;
   --danger:     #E58A82;  --danger-soft:  #3A1512;
 
   /* Catégories (versions claires pour le contraste sur sombre + pastels assombris) */
-  --cat-q: #5FC4C9;  --cat-q-soft: #143034;  /* teal clair / lavande sombre */
-  --cat-p: #A79BE6;  --cat-p-soft: #241F3A;  /* myrtille clair / violet sombre */
-  --cat-c: #E59BB6;  --cat-c-soft: #3A2331;  /* framboise clair / rosé sombre */
+  --cat-q: #FABF52;  --cat-q-soft: #3A2E12;  /* doré clair / doré sombre */
+  --cat-p: #FAA596;  --cat-p-soft: #3A241F;  /* salmon clair / salmon sombre */
+  --cat-c: #FA8952;  --cat-c-soft: #3A2014;  /* corail clair / corail sombre */
 
   --ring: var(--accent);
 }
@@ -493,7 +493,7 @@ h3 {
   background: var(--hero-bg); border-color: var(--hero-line); color: var(--hero-ink);
   --foreground: var(--hero-ink);
   --muted: color-mix(in srgb, var(--hero-ink) 66%, transparent);
-  --accent: #5FC4C9; /* teal clair, lisible sur le bloc plum */
+  --accent: #FABF52; /* doré clair, lisible sur le bloc plum */
 }
 .box--fill .btn-primary { background: var(--hero-ink); color: var(--hero-bg); border-color: transparent; }
 
@@ -789,7 +789,6 @@ h3 {
 .home-lg .preview-head .ph-brand { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; color: var(--foreground); }
 .home-lg .search-card { background: var(--card-bg); border-radius: var(--radius); padding: 18px; }
 .home-lg .search-card .search { border: 2px solid var(--accent); border-radius: 12px; background: var(--card-bg); }
-.home-lg .qk-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .home-lg .local-note { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 12px; color: var(--muted); }
 
 /* « Par où commencer » — cartes d'entrée */

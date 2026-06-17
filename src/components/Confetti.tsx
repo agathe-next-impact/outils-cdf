@@ -7,8 +7,8 @@
  */
 import { useEffect, useState } from "react";
 
-// Palette resserrée : rose + crème, un soupçon de gris-bleu, gris — discret.
-const COLORS = ["#a05f5d", "#c99d9c", "#e7d6c2", "#a4b1b7", "#9b978f"];
+// Palette resserrée : corail + doré + salmon + pêche — chaude et discrète.
+const COLORS = ["#FA8952", "#FABF52", "#FAA596", "#FAD3AD", "#FAD352"];
 
 interface Particle {
   id: number;

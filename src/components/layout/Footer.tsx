@@ -10,10 +10,10 @@ import { useHydrated } from "@/store/hydration";
 import { FOCUS_RING } from "@/lib/a11y";
 import { EDITEUR, SITE } from "@/config/site";
 
-// Mascotte lisible sur le plum : accent teal clair + visage plum (le wordmark
+// Mascotte lisible sur le plum : accent doré clair + visage plum (le wordmark
 // reste en cream via la couleur héritée du footer).
 const LOGO_ON_PLUM = {
-  "--accent": "#5FC4C9",
+  "--accent": "#FABF52",
   "--on-accent": "#16292C",
 } as CSSProperties;
 

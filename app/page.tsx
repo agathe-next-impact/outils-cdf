@@ -117,10 +117,7 @@ export default function HomePage() {
               <span className="mono">local · session</span>
             </div>
             <div className="search-card">
-              <PrivateCatalogSearch
-                entries={catalog}
-                quickKeywords={["triggers", "anxiété", "ressources", "sommeil"]}
-              />
+              <PrivateCatalogSearch entries={catalog} />
               <p className="local-note">
                 <GameIcon name="lock" size={13} aria-hidden />
                 Un mot-clé, un thème, une situation : tout reste sur ton appareil.

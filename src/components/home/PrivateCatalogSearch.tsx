@@ -16,11 +16,8 @@ function searchText(entry: CatalogEntry): string {
 
 export function PrivateCatalogSearch({
   entries,
-  quickKeywords,
 }: {
   entries: CatalogEntry[];
-  /** Mots-clés cliquables affichés sous le champ tant qu'aucune recherche n'est saisie. */
-  quickKeywords?: string[];
 }) {
   const [query, setQuery] = useState("");
 
@@ -53,21 +50,6 @@ export function PrivateCatalogSearch({
           aria-label="Rechercher un outil"
         />
       </div>
-
-      {quickKeywords && quickKeywords.length > 0 && query.trim() === "" && (
-        <div className="qk-chips">
-          {quickKeywords.map((kw) => (
-            <button
-              key={kw}
-              type="button"
-              className={`chip ${FOCUS_RING}`}
-              onClick={() => setQuery(kw)}
-            >
-              {kw}
-            </button>
-          ))}
-        </div>
-      )}
 
       {query.trim() !== "" && (
         <div className="private-search-results" aria-live="polite">
