@@ -4,7 +4,7 @@
  *   - Grille modulaire (bento) à GOUTTIÈRE : cartes arrondies espacées.
  *   - ARRONDIS doux (cartes ~24px, boutons pilule) + OMBRES douces teintées.
  *   - Fond QUASI-BLANC + bandes neutres très claires ; encre PLUM.
- *   - Accent DORÉ : --accent est ASSOMBRI en ambre pour l'AA (texte/fills) ; --accent-bright
+ *   - Accent DORÉ : --accent est ASSOMBRI en jaune foncé pour l'AA (texte/fills) ; --accent-bright
  *     (#FABF52, doré de marque) reste DÉCORATIF (blobs), jamais sous du texte.
  *   - Exception domaine santé mentale : rouge (danger crise) conservé ; warning neutre.
  *   - Clair par défaut + sombre (next-themes, classe .dark). prefers-reduced-motion respecté.
@@ -76,8 +76,8 @@
   --border:      #E3E7E3;  /* filet hairline (faint)                         */
   --line-strong: #cfd6d4;  /* filet au survol                               */
 
-  --accent:        #9A6A12;  /* ambre doré assombri — AA sur cream/blanc (texte + fills) */
-  --accent-strong: #7E560C;  /* appui / pressé / hover */
+  --accent:        #8A7400;  /* jaune foncé (moutarde) — AA sur cream/blanc (texte + fills) */
+  --accent-strong: #6E5D00;  /* appui / pressé / hover */
   --accent-soft:   #FBE9C2;  /* fond doux (doré pâle) */
   --accent-bright: #FABF52;  /* doré de marque — DÉCORATIF (blobs), jamais sous texte */
   --accent-rgb:    250, 191, 82;  /* doré de marque, pour les ombres/glows teintées */
@@ -103,7 +103,7 @@
 
   /* Catégories : 1 accent + 1 pastel assorti par catégorie (accents AA sur blanc).
      Triade chaude : doré / salmon / corail (3 catégories distinctes). */
-  --cat-q: #9A6A12;  --cat-q-soft: #FBE9C2;  /* questionnaires — doré / doré pâle */
+  --cat-q: #8A7400;  --cat-q-soft: #FBE9C2;  /* questionnaires — jaune foncé / doré pâle */
   --cat-p: #BC4E54;  --cat-p-soft: #FCE0DA;  /* parcours — salmon assombri / salmon pâle (AA sur blanc) */
   --cat-c: #C04A22;  --cat-c-soft: #FCDFCB;  /* carnets — corail / corail pâle (AA sur blanc) */
 

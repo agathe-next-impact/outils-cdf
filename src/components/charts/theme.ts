@@ -13,7 +13,7 @@ import { useEffect, useState } from "react";
 import type { XAxisProps } from "recharts";
 
 /* --- Accents (tokens globals.css ; fallback si token non émis) --- */
-export const CHART_BLUE = "var(--color-accent, #9A6A12)";   /* primaire : ambre doré  */
+export const CHART_BLUE = "var(--color-accent, #8A7400)";   /* primaire : jaune foncé */
 export const CHART_RED = "var(--color-danger, #C0453C)";    /* attention/danger      */
 export const CHART_YELLOW = "var(--color-muted, #5E7176)";  /* secondaire : gris-teal */
 
