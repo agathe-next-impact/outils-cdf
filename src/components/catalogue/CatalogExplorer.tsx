@@ -35,13 +35,16 @@ function norm(s: string): string {
 export function CatalogExplorer({
   entries,
   categories,
+  initialKeyword,
 }: {
   entries: CatalogEntry[];
   categories: CategoryInfo[];
+  /** Mot clé pré-sélectionné (ex. arrivée depuis la recherche d'accueil `/outils?kw=…`). */
+  initialKeyword?: string;
 }) {
   const [cat, setCat] = useState<ToolCategory | "all">("all");
   const [dur, setDur] = useState<DurFilter>("all");
-  const [keyword, setKeyword] = useState("all");
+  const [keyword, setKeyword] = useState(() => (initialKeyword ? norm(initialKeyword) : "all"));
   const [sort, setSort] = useState<SortKey>("default");
 
   const keywordOptions = useMemo(() => {

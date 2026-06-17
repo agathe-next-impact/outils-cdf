@@ -8,8 +8,13 @@ export const metadata: Metadata = {
   description: "Explorer tous les outils Peer to Peer par catégorie, durée et tri.",
 };
 
-export default function OutilsPage() {
+export default async function OutilsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ kw?: string }>;
+}) {
   const catalog = getCatalog();
+  const { kw } = await searchParams;
 
   return (
     <PageWrapper maxWidth="full">
@@ -20,7 +25,8 @@ export default function OutilsPage() {
           Filtre par type ou trouve un format adapté à ton temps.
         </span>
       </div>
-      <CatalogExplorer entries={catalog} categories={CATEGORIES} />
+      {/* `key` force le remontage (et le ré-amorçage du filtre) quand le mot clé change. */}
+      <CatalogExplorer key={kw ?? "all"} entries={catalog} categories={CATEGORIES} initialKeyword={kw} />
     </PageWrapper>
   );
 }

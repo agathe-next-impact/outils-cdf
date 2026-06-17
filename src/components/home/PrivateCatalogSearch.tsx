@@ -10,33 +10,31 @@ function norm(value: string): string {
   return value.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
 }
 
-function searchText(entry: CatalogEntry): string {
-  return norm(`${entry.title} ${entry.shortTitle ?? ""} ${entry.summary} ${(entry.keywords ?? []).join(" ")}`);
-}
-
 export function PrivateCatalogSearch({
   entries,
 }: {
   entries: CatalogEntry[];
 }) {
   const [query, setQuery] = useState("");
-
   const normalizedQuery = norm(query.trim());
-  const results = useMemo(() => {
+
+  // Pool de mots clés dédupliqués (clé normalisée → libellé d'origine), trié fr.
+  const keywords = useMemo(() => {
+    const seen = new Map<string, string>();
+    for (const entry of entries) {
+      for (const kw of entry.keywords ?? []) {
+        const key = norm(kw);
+        if (!seen.has(key)) seen.set(key, kw);
+      }
+    }
+    return [...seen.values()].sort((a, b) => a.localeCompare(b, "fr"));
+  }, [entries]);
+
+  // La recherche suggère uniquement des mots clés (pas d'outils).
+  const matches = useMemo(() => {
     if (!normalizedQuery) return [];
-
-    return entries
-      .filter((entry) => {
-        if (!entry.available) return false;
-        return searchText(entry).includes(normalizedQuery);
-      })
-      .slice(0, 4);
-  }, [entries, normalizedQuery]);
-
-  const suggestion = results.find((entry) => {
-    const label = norm(entry.shortTitle ?? entry.title);
-    return label !== normalizedQuery;
-  });
+    return keywords.filter((kw) => norm(kw).includes(normalizedQuery)).slice(0, 6);
+  }, [keywords, normalizedQuery]);
 
   return (
     <div className="private-search">
@@ -46,39 +44,29 @@ export function PrivateCatalogSearch({
           type="search"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
-          placeholder="Rechercher un outil..."
-          aria-label="Rechercher un outil"
+          placeholder="Rechercher un mot clé..."
+          aria-label="Rechercher un mot clé"
         />
       </div>
 
       {query.trim() !== "" && (
         <div className="private-search-results" aria-live="polite">
-          {suggestion ? (
-            <button
-              type="button"
-              className={`search-suggestion ${FOCUS_RING}`}
-              onClick={() => setQuery(suggestion.shortTitle ?? suggestion.title)}
-            >
-              <GameIcon name="sparkles" size={14} aria-hidden />
-              Suggestion&nbsp;: {suggestion.shortTitle ?? suggestion.title}
-            </button>
-          ) : null}
-          {results.length > 0 ? (
-            results.map((entry) => (
+          {matches.length > 0 ? (
+            matches.map((kw) => (
               <Link
-                key={entry.slug}
-                href={`/outils/${entry.slug}`}
+                key={kw}
+                href={`/outils?kw=${encodeURIComponent(kw)}`}
                 className={`private-search-result ${FOCUS_RING}`}
               >
                 <span>
-                  <GameIcon name={entry.iconName} size={16} aria-hidden />
-                  {entry.shortTitle ?? entry.title}
+                  <GameIcon name="tag" size={16} aria-hidden />
+                  {kw}
                 </span>
                 <GameIcon name="arrow-right" size={14} aria-hidden />
               </Link>
             ))
           ) : (
-            <p className="private-search-empty">Aucun outil trouvé.</p>
+            <p className="private-search-empty">Aucun mot clé trouvé.</p>
           )}
         </div>
       )}
