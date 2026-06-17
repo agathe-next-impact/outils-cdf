@@ -27,7 +27,7 @@ export function accentBg(accent: "yellow" | "red" | "blue"): string {
     case "yellow":
       return "bg-warning-soft text-foreground";
     case "red":
-      return "bg-danger text-on-accent";
+      return "bg-danger text-on-danger";
     case "blue":
       return "bg-surface-2 text-foreground";
   }

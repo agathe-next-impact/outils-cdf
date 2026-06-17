@@ -88,7 +88,7 @@ export function SessionPanel({
                     resetAll();
                     setConfirming(false);
                   }}
-                  className={`bg-danger px-3 py-1 font-semibold text-on-accent ${FOCUS_RING}`}
+                  className={`bg-danger px-3 py-1 font-semibold text-on-danger ${FOCUS_RING}`}
                 >
                   Oui, tout effacer
                 </button>

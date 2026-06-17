@@ -40,7 +40,8 @@
   --color-warning-soft: var(--warning-soft);
   --color-danger: var(--danger);
   --color-danger-soft: var(--danger-soft);
-  --color-danger-ink: var(--on-accent);
+  --color-danger-ink: var(--on-danger);
+  --color-on-danger: var(--on-danger);           /* texte sur aplat danger (rouge) — découplé de l'accent */
 
   /* Bloc inverse (hero sombre) */
   --color-hero-bg: var(--hero-bg);
@@ -76,12 +77,13 @@
   --border:      #E3E7E3;  /* filet hairline (faint)                         */
   --line-strong: #cfd6d4;  /* filet au survol                               */
 
-  --accent:        #8A7400;  /* jaune foncé (moutarde) — AA sur cream/blanc (texte + fills) */
-  --accent-strong: #6E5D00;  /* appui / pressé / hover */
+  --accent:        #FABF52;  /* doré vif (même jaune qu'en sombre) — texte clair faible AA, voir note */
+  --accent-strong: #E0A52A;  /* appui / pressé / hover (jaune plus profond) */
   --accent-soft:   #FBE9C2;  /* fond doux (doré pâle) */
-  --accent-bright: #FABF52;  /* doré de marque — DÉCORATIF (blobs), jamais sous texte */
+  --accent-bright: #FABF52;  /* doré de marque — DÉCORATIF (blobs) */
   --accent-rgb:    250, 191, 82;  /* doré de marque, pour les ombres/glows teintées */
-  --on-accent:     #FCFCFB;  /* quasi-blanc sur aplat ambre */
+  --on-accent:     #16292C;  /* encre plum sur aplat doré clair (boutons/cartes lisibles) */
+  --on-danger:     #FCFCFB;  /* quasi-blanc sur aplat danger (rouge foncé) */
 
   /* Accent SECONDAIRE « corail » — duo d'énergie (chiffres clés, highlight,
      1 surface teintée). Le doré reste primaire (nav, CTA, identité). Dosé. */
@@ -103,7 +105,7 @@
 
   /* Catégories : 1 accent + 1 pastel assorti par catégorie (accents AA sur blanc).
      Triade chaude : doré / salmon / corail (3 catégories distinctes). */
-  --cat-q: #8A7400;  --cat-q-soft: #FBE9C2;  /* questionnaires — jaune foncé / doré pâle */
+  --cat-q: #FABF52;  --cat-q-soft: #FBE9C2;  /* questionnaires — doré vif / doré pâle */
   --cat-p: #BC4E54;  --cat-p-soft: #FCE0DA;  /* parcours — salmon assombri / salmon pâle (AA sur blanc) */
   --cat-c: #C04A22;  --cat-c-soft: #FCDFCB;  /* carnets — corail / corail pâle (AA sur blanc) */
 
@@ -138,6 +140,7 @@
   --accent-bright: #FABF52;  /* décoratif (blobs) — déjà clair en sombre */
   --accent-rgb:    250, 191, 82;  /* glow teinté (doré clair) */
   --on-accent:     #241A06;  /* texte foncé sur aplat doré clair */
+  --on-danger:     #241A06;  /* texte foncé sur aplat danger clair (rouge clair en sombre) */
 
   --accent-2:        #FA8952;  /* corail clair — AA sur sombre */
   --accent-2-bright: #FA8952;

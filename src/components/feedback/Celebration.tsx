@@ -12,7 +12,7 @@ import type { Accent } from "@/engines/types";
 
 const BAND: Record<Accent, string> = {
   blue: "bg-surface-2 text-foreground", /* neutre : l'accent rose reste sur l'icône/le filet */
-  red: "bg-danger text-on-accent",      /* rouge sécurité (conservé) */
+  red: "bg-danger text-on-danger",      /* rouge sécurité (conservé) */
   yellow: "bg-surface-2 text-foreground",
 };
 const BORDER: Record<Accent, string> = {
@@ -41,7 +41,7 @@ export function Celebration({
         <GameIcon
           name={iconName}
           size={24}
-          className={accent === "red" ? "text-on-accent" : accent === "blue" ? "text-accent" : "text-foreground"}
+          className={accent === "red" ? "text-on-danger" : accent === "blue" ? "text-accent" : "text-foreground"}
         />
         <h2 className="font-heading text-xl">{title}</h2>
       </div>

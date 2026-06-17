@@ -101,7 +101,7 @@ export function Footer() {
                   <span>Effacer toutes tes données de session&nbsp;?</span>
                   <button
                     type="button"
-                    className={`bg-danger px-3 py-1 font-semibold text-on-accent ${FOCUS_RING}`}
+                    className={`bg-danger px-3 py-1 font-semibold text-on-danger ${FOCUS_RING}`}
                     onClick={() => {
                       resetAll();
                       setConfirming(false);

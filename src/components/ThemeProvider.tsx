@@ -2,7 +2,7 @@
 
 /**
  * ThemeProvider — fin wrapper autour de next-themes.
- * Monté dans le layout racine (attribute="class", defaultTheme="system").
+ * Monté dans le layout racine (attribute="class", defaultTheme="dark").
  */
 import { ThemeProvider as NextThemesProvider } from "next-themes";
 import * as React from "react";
