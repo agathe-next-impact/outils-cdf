@@ -11,6 +11,7 @@ import { FloatingHelp } from "@/components/safety/FloatingHelp";
 import { ServiceWorkerRegister } from "@/components/pwa/ServiceWorkerRegister";
 import { InstallBanner } from "@/components/pwa/InstallBanner";
 import { Analytics } from "@/components/analytics/Analytics";
+import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import { SITE, EDITEUR } from "@/config/site";
 
 const DESCRIPTION =
@@ -140,6 +141,8 @@ export default function RootLayout({
           <ServiceWorkerRegister />
           {/* Mesure d'audience : chargée uniquement après consentement (bandeau RGPD). */}
           <Analytics />
+          {/* Vercel Web Analytics */}
+          <VercelAnalytics />
         </ThemeProvider>
       </body>
     </html>
