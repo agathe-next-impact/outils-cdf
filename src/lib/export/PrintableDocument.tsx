@@ -1,5 +1,6 @@
 import type { NeutralBlock, NeutralDocument } from "./neutralDocument";
 import { formatDateFr } from "../format";
+import { SITE } from "@/config/site";
 
 function Block({ block }: { block: NeutralBlock }) {
   switch (block.kind) {
@@ -96,6 +97,9 @@ export function PrintableDocument({ doc }: { doc: NeutralDocument }) {
           ))}
         </section>
       ))}
+      <footer className="mt-6 border-t pt-2 text-xs">
+        {SITE.name} — {SITE.url.replace(/^https?:\/\//, "")}
+      </footer>
     </article>
   );
 }

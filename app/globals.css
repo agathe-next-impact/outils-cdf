@@ -85,11 +85,11 @@
   --on-accent:     #16292C;  /* encre plum sur aplat doré clair (boutons/cartes lisibles) */
   --on-danger:     #FCFCFB;  /* quasi-blanc sur aplat danger (rouge foncé) */
 
-  /* Accent SECONDAIRE « corail » — duo d'énergie (chiffres clés, highlight,
+  /* Accent SECONDAIRE « vermillon » — duo d'énergie (chiffres clés, highlight,
      1 surface teintée). Le doré reste primaire (nav, CTA, identité). Dosé. */
-  --accent-2:        #C04A22;  /* corail assombri — AA sur blanc/cream (texte + chiffres) */
-  --accent-2-bright: #FA8952;  /* corail vif — décoratif */
-  --accent-2-soft:   #FCDFCB;  /* voile corail — surface teintée douce / highlight */
+  --accent-2:        #C8391C;  /* vermillon profond — AA sur blanc/cream (texte + chiffres) */
+  --accent-2-bright: #F0492B;  /* vermillon vif — décoratif */
+  --accent-2-soft:   #FBDACB;  /* voile vermillon — surface teintée douce / highlight */
 
   --hero-bg:   #16292C;  --hero-ink: #FCFCFB;  --hero-line: #2A3F43;  /* bloc plum */
 
@@ -104,10 +104,10 @@
   --band-bg:       #F2F2F0;  /* fond de bande / panneau : gris très clair (séparation douce) */
 
   /* Catégories : 1 accent + 1 pastel assorti par catégorie (accents AA sur blanc).
-     Triade chaude : doré / salmon / corail (3 catégories distinctes). */
+     Triade chaude : doré / salmon / vermillon (3 catégories distinctes). */
   --cat-q: #FABF52;  --cat-q-soft: #FBE9C2;  /* questionnaires — doré vif / doré pâle */
   --cat-p: #BC4E54;  --cat-p-soft: #FCE0DA;  /* parcours — salmon assombri / salmon pâle (AA sur blanc) */
-  --cat-c: #C04A22;  --cat-c-soft: #FCDFCB;  /* carnets — corail / corail pâle (AA sur blanc) */
+  --cat-c: #C8391C;  --cat-c-soft: #FBDACB;  /* carnets — vermillon / vermillon pâle (AA sur blanc) */
 
   /* Sécurité (exception crise) + warning NEUTRE (ni jaune ni teal) */
   --warning:    #5E7176;  --warning-soft: #ECEAE4;  /* gris-teal neutre */
@@ -142,9 +142,9 @@
   --on-accent:     #241A06;  /* texte foncé sur aplat doré clair */
   --on-danger:     #241A06;  /* texte foncé sur aplat danger clair (rouge clair en sombre) */
 
-  --accent-2:        #FA8952;  /* corail clair — AA sur sombre */
-  --accent-2-bright: #FA8952;
-  --accent-2-soft:   #3A2014;  /* voile corail sombre */
+  --accent-2:        #FB6A48;  /* vermillon clair — AA sur sombre */
+  --accent-2-bright: #FB6A48;
+  --accent-2-soft:   #3A1A12;  /* voile vermillon sombre */
 
   --hero-bg:   #0A1517;  --hero-ink: #F1F4F3;  --hero-line: #2A3F43;
 
@@ -163,7 +163,7 @@
   /* Catégories (versions claires pour le contraste sur sombre + pastels assombris) */
   --cat-q: #FABF52;  --cat-q-soft: #3A2E12;  /* doré clair / doré sombre */
   --cat-p: #FAA596;  --cat-p-soft: #3A241F;  /* salmon clair / salmon sombre */
-  --cat-c: #FA8952;  --cat-c-soft: #3A2014;  /* corail clair / corail sombre */
+  --cat-c: #FB6A48;  --cat-c-soft: #3A1A12;  /* vermillon clair / vermillon sombre */
 
   --ring: var(--accent);
 }

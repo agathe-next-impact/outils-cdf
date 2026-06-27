@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getDefinition, allSlugs } from "@/engines/registry";
-import { getCatalog } from "@/data/catalog";
+import { getCatalogEntry } from "@/data/catalog";
 import { ToolHost } from "@/engines/ToolHost";
 import { PageWrapper } from "@/components/layout/PageWrapper";
 import { ContentRenderer } from "@/components/content/ContentRenderer";
@@ -23,7 +23,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
-  const entry = getCatalog().find((e) => e.slug === slug);
+  const entry = getCatalogEntry(slug);
   if (!entry) return {};
   return pageMetadata({
     title: entry.title,
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function ToolPage({ params }: Params) {
   const { slug } = await params;
-  const entry = getCatalog().find((e) => e.slug === slug);
+  const entry = getCatalogEntry(slug);
   if (!entry) notFound();
 
   const definition = getDefinition(slug);

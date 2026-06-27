@@ -269,7 +269,13 @@ function toMeta(def: ToolMeta): ToolMeta {
   };
 }
 
-export function getCatalog(): CatalogEntry[] {
+/**
+ * Outils volontairement MASQUÉS des listes (catalogue, catégories, mégamenu,
+ * recherche, sitemap). Leur page reste accessible par lien direct.
+ */
+const HIDDEN_SLUGS = new Set<string>(["escape"]);
+
+function buildCatalog(): CatalogEntry[] {
   const builtSlugs = new Set(TOOL_DEFINITIONS.map((d) => d.slug));
   const built: CatalogEntry[] = TOOL_DEFINITIONS.map((d) => ({
     ...toMeta(d),
@@ -278,9 +284,19 @@ export function getCatalog(): CatalogEntry[] {
   const planned: CatalogEntry[] = PLANNED.filter(
     (p) => !builtSlugs.has(p.slug)
   ).map((p) => ({ ...p, available: false }));
-  // Ordre stable : on suit l'ordre de PLANNED (liste de référence des 11 outils).
+  // Ordre stable : on suit l'ordre de PLANNED (liste de référence des outils).
   const bySlug = new Map<string, CatalogEntry>([...built, ...planned].map((e) => [e.slug, e]));
   return PLANNED.map((p) => bySlug.get(p.slug)!).filter(Boolean);
+}
+
+/** Catalogue affiché : sans les outils masqués. */
+export function getCatalog(): CatalogEntry[] {
+  return buildCatalog().filter((e) => !HIDDEN_SLUGS.has(e.slug));
+}
+
+/** Entrée par slug, outils masqués INCLUS (la route directe reste accessible). */
+export function getCatalogEntry(slug: string): CatalogEntry | undefined {
+  return buildCatalog().find((e) => e.slug === slug);
 }
 
 export function getCatalogByCategory(category: ToolCategory): CatalogEntry[] {
