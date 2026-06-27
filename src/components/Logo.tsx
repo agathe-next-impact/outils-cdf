@@ -2,7 +2,7 @@ import { SITE } from "@/config/site";
 
 /**
  * Logo « Peer to Peer » — mascotte « Brioche » de la charte Lagune : un carré
- * arrondi en accent framboise, deux yeux + un sourire en cream, deux joues rosées.
+ * arrondi en accent doré, deux yeux + un sourire en cream, deux joues rosées.
  * Couleurs via tokens → s'adapte au thème (clair/sombre) et au contexte.
  *
  * Purement présentationnel (aucun hook) → utilisable côté serveur et client.
@@ -27,7 +27,7 @@ export function Logo({
         aria-hidden
         className="shrink-0"
       >
-        <rect x="4" y="4" width="64" height="64" rx="20" fill="var(--accent-2)" />
+        <rect x="4" y="4" width="64" height="64" rx="20" fill="var(--accent)" />
         <circle cx="26" cy="30" r="4" fill="var(--on-accent)" />
         <circle cx="46" cy="30" r="4" fill="var(--on-accent)" />
         <path

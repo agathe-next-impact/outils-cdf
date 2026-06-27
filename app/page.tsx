@@ -189,11 +189,11 @@ export default function HomePage() {
             </p>
           </div>
           <div className="home-ways">
-            {WAYS.map((w, i) => (
+            {WAYS.map((w) => (
               <div
                 key={w.badge}
                 data-cat={w.cat}
-                className={`way ${i === 1 ? "way-fill" : "way-soft"}`}
+                className="way way-soft"
               >
                 <span className="wbadge">{w.badge}</span>
                 <h3>{w.title}</h3>
